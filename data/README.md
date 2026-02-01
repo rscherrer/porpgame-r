@@ -12,4 +12,4 @@ This folder contains the following data:
 
 ### Permissions
 
-Copyright (c) 2026, Raphaël Scherrer. This data is licensed under the CC-BY 4.0 license (see [here](LICENSE.txt)).
+Copyright (c) 2026, Raphaël Scherrer. This data is licensed under the CC-BY 4.0 license (see [here](../LICENSE_DATA.txt)).
