@@ -21,4 +21,4 @@ This code was developed on Ubuntu Linux 24.04 LTS, in [RStudio](https://posit.co
 
 ## Permissions
 
-Copyright (c) 2026, Raphaël Scherrer. This code is licensed under the MIT license (see [here](LICENSE.txt)), and comes with no guarantee whatsoever. The data accompanying this repository is licensed under the CC-BY 4.0 license (see [here](data/LICENSE.txt)).
+Copyright (c) 2026, Raphaël Scherrer. This code is licensed under the MIT license (see [here](LICENSE.txt)), and comes with no guarantee whatsoever. The data and figures accompanying this repository are licensed under the CC-BY 4.0 license (see [here](LICENSE_DATA.txt)).
