@@ -1,0 +1,17 @@
+energy 1
+charisma 3
+knowledge 5
+npubs 4
+nstart 10
+cost 5 5 6 7
+start 1 2 3 4 5 6 7 8 9 10
+fixcirc 0
+nmarket 5
+ncirc 2
+ndraw 5
+maxturns 0
+ngames 1000
+seed 1769960175430225025
+savepars 1
+savedat 1
+verbose 0
