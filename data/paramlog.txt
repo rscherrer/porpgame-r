@@ -11,7 +11,7 @@ ncirc 2
 ndraw 5
 maxturns 0
 ngames 1000
-seed 1769960175430225025
+seed 1769960175430225152
 savepars 1
 savedat 1
 verbose 0
